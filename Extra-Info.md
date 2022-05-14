@@ -123,7 +123,7 @@ berry / bspwm
 # Notes
 
 ## Playerctl Only
-Note that this rice only uses playerctl for music parts if you want to change it to mpd just edit some configs like ``bin/polybar/status`` and ``eww/scripts/music``
+Note that this rice only uses playerctl for music parts if you want to change it to mpd just edit some configs like ``bin/polybar/status`` and ``eww/scripts/music`` but you can still use mpc using your music function keys
 
 ## No Libadwaita and Kvantum themes
 Im still working in on libadwaita and for kvantum I don't know it will come
