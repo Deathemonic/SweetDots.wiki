@@ -369,6 +369,9 @@ And change it at your corresponding language ***J = Japanse, K = Korean, CL = Cl
 ### Polybar Dots
 Just add ``dot`` between the modules in ``polybar/config.ini`` _line 47_
 
+### Profile picture
+Replace ``eww/assets/profile.png`` with your own
+
 # Keybinds
 
 ## Berry
