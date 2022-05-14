@@ -1,8 +1,127 @@
 # Features
+* Dynamic music module and widget
+* Dynamic Polybar Interface
+* Custom Pastel Theme
+* Dashboard
+* Calendar Panel
+* Resource Panel
+* EWW lockscreen
+* Better Directory Stucture
+* Both Berry and BSPWM support (more soon)
+* CJK support
+* Animated compositor
 
 # Directory Stucture
+```sh
+berry / bspwm
+├─ bin
+│  ├─ eww
+│  │  ├─ cal
+│  │  ├─ dashboard
+│  │  ├─ eww
+│  │  ├─ lock
+│  │  └─ resources
+│  ├─ polybar
+│  │  ├─ bar
+│  │  ├─ scroll
+│  │  └─ status
+│  ├─ rofi
+│  │  ├─ askpass
+│  │  ├─ bluetooth
+│  │  ├─ confirm
+│  │  ├─ launcher
+│  │  ├─ network
+│  │  ├─ power
+│  │  ├─ run
+│  │  ├─ screenshot
+│  │  └─ window
+│  ├─ brightness
+│  ├─ compositor
+│  ├─ dunst
+│  ├─ programs
+│  ├─ takeshot
+│  └─ volume
+├─ cava
+│  └─ config
+├─ dunst
+│  ├─ icons
+│  │  ├─ clock.svg
+│  │  ├─ image.svg
+│  │  ├─ loader.svg
+│  │  ├─ moon.svg
+│  │  ├─ sun.svg
+│  │  ├─ volume-1.svg
+│  │  ├─ volume-2.svg
+│  │  ├─ volume-x.svg
+│  │  └─ volume.svg
+│  └─ dunstrc
+├─ eww
+│  ├─ assets
+│  │  ├─ fallback.png
+│  │  ├─ lockscreen.png
+│  │  └─ profile.png
+│  ├─ scripts
+│  │  ├─ check
+│  │  ├─ month
+│  │  ├─ music
+│  │  ├─ quotes
+│  │  ├─ system
+│  │  └─ weather
+│  ├─ src
+│  │  ├─ scss
+│  │  │  ├─ widgets
+│  │  │  │  ├─ calendar.scss
+│  │  │  │  ├─ clock.scss
+│  │  │  │  ├─ music.scss
+│  │  │  │  ├─ profile.scss
+│  │  │  │  ├─ quote.scss
+│  │  │  │  ├─ resources.scss
+│  │  │  │  └─ weather.scss
+│  │  │  ├─ colors.scss
+│  │  │  └─ style.scss
+│  │  └─ yuck
+│  │     ├─ variables.yuck
+│  │     ├─ widgets.yuck
+│  │     └─ windows.yuck
+│  ├─ eww.scss
+│  └─ eww.yuck
+├─ kitty
+│  ├─ colors.conf
+│  ├─ kitty.conf
+│  ├─ mappings.conf
+│  └─ tabs.conf
+├─ polybar
+│  ├─ colors.ini
+│  ├─ config.ini
+│  ├─ decor.ini
+│  ├─ modules.ini
+│  └─ system.ini
+├─ rofi
+│  ├─ askpass.rasi
+│  ├─ bluetooth.rasi
+│  ├─ colors.rasi
+│  ├─ confirm.rasi
+│  ├─ launcher.rasi
+│  ├─ networkmenu.ini
+│  ├─ networkmenu.rasi
+│  ├─ power.rasi
+│  ├─ run.rasi
+│  ├─ screenshot.rasi
+│  └─ window.rasi
+├─ sxhkd
+│  └─ window.rasi
+├─ wallpapers
+│  ├─ pastel-car-blue.jpg
+│  ├─ pastel-headphones-blue.jpg
+│  └─ pastel-headphones-pink.jpg
+├─ autostart (berry)
+├─ bspwmrc (bspwm)
+├─ picom.conf
+└─ Xresources
+```
 
 # Screenshots
+WIP
 
 # Notes
 
