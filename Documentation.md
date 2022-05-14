@@ -34,6 +34,7 @@ A complete list of dependencies needed (I can't be bother listing them with ther
 * xcolor 
 * mpd
 * mpc 
+* mpdris2
 * polkit-gnome 
 * xfce4-power-manager 
 * viewnior 
