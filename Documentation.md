@@ -429,7 +429,7 @@ Replace the old wallpapers from ``~/.config/[berry/bspwm]/wallpapers``
 | Change Focus                       | ``Alt + Tab`` |
 | Move Window to Center              | ``Win + C``  |
 | Close Window                       | ``Win + X`` |
-| Quit                               | ``Win + Shift + Q |
+| Quit                               | ``Win + Shift + Q`` |
 
 ## BSPWM
 | Actions                            | Keys               |
