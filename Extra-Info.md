@@ -120,9 +120,6 @@ berry / bspwm
 └─ Xresources
 ```
 
-# Screenshots
-WIP
-
 # Notes
 
 ## Playerctl Only
