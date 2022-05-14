@@ -224,7 +224,6 @@ Now run the install script
 ./papirus-folders -C cat-flamingo --theme Papirus-Dark
 ```
 
-
 ### Spotify
 First you need spicetify installed
 
@@ -286,12 +285,22 @@ Now open VSCode and type
 
 and select ``Pastel``
 
-
 ### YouTube
-WIP
+1. Install [Enhancer for Youtube](https://www.mrfdev.com/enhancer-for-youtube)
+
+2. Then left click on the extension and scroll down until you can see the backup section
+
+3. After than copy the contents from [youtube](https://github.com/Deathemonic/Pastel/blob/youtube/youtube) text from my Pastel Repository from the ``youtube`` branch
+
+4. Click Import from the extension and paste in the box and click import again
+
 
 ### Github
-WIP
+1. Install [Github Redefine](https://github.com/refined-github/refined-github) 
+
+2. Then right click the extension and go to manage extension/preferences (depends on the browser) 
+
+3. After that copy the contents from [github.css](https://github.com/Deathemonic/Pastel/blob/github/github.css) from my Pastel Repository from the ``github`` branch and paste it to ``Custom CSS``
 
 ### Startpage
 WIP
