@@ -13,6 +13,8 @@ At first it used to be only berrywm cause I want this dotfiles to be centered at
 
 But berrywm share the same usuage as bspwm, well the berrwm it's not really feature pack but it's best for low end devices, for minimalist people, and people who likes manual tilers
 
+More Window Managers will be added soon like i3, dwm, or maybe sway
+
 After a  lot of thinking I decide add BSPWM support and rename the repository to SweetDots
 
 ## Ports
