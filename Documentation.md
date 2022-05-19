@@ -304,7 +304,20 @@ and select ``Pastel``
 3. After that copy the contents from [github.css](https://github.com/Deathemonic/Pastel/blob/github/github.css) from my Pastel Repository from the ``github`` branch and paste it to ``Custom CSS``
 
 ### Startpage
-WIP
+For the startpage we gonna use fork of Ocean-Startpage with pastel colors
+
+Clone the pastel startpage from my pastel repository
+```sh
+git clone https://github.com/Deathemonic/Pastel -b startpage ~/.startpage
+```
+
+* Firefox:
+
+  Type ``about:preferences#home`` in your address bar and now you will see ``Homepage and new windows`` and click where it says ``Firefox Home (Default)`` and switch it to ``Custom URLs``. Then put the box the startpage **index.html** it should be on ``~/.startpage/index.html``. The box should say ``file:///home/[user]/.startpage/index.html`` (replace your ``user`` with your ***home username***)
+
+* Chrome:
+
+  WIP
 
 ### FirefoxCSS
 You can use cascade with pastel colors
