@@ -1,5 +1,11 @@
 # FAQ
-WIP
+* Will this conflict with my configs?
+
+  No, Because this has it's own folder isolation so your configs in ``~/.config``
+
+* Wallpapers are blurry, big, out of place
+
+  The wallpapers in the repo is on ``1980x800`` so you need to download a higher resolution of the wallpaper in https://www.wallpaperflare.com/search?wallpaper=pastel and put them in the config directory. For info [here](https://github.com/Deathemonic/SweetDots/wiki/Documentation#wallpaper-resolution)
 
 # Tips And Tricks
 
