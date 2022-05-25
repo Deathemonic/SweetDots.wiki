@@ -1,11 +1,31 @@
+# Fixes
+## Wallpapers are blurry, big, out of place
+
+_The wallpapers in the repo is on ``1980x800`` so you need to download a higher resolution of the wallpaper in https://www.wallpaperflare.com/search?wallpaper=pastel and put them in the config directory. For info [here](https://github.com/Deathemonic/SweetDots/wiki/Documentation#wallpaper-resolution)_
+
+## My system is kinda laggy
+
+_It's due to zscroll is executing the playerctl in the background you can kill it using:_ 
+```sh
+killall zscroll
+```
+_But this disable this music module in your bar ``polybar & waybar`` if you want to keep the module and remove the scroll you can do this method:_
+  * Polybar
+    
+    _Replace the ``modules.ini`` in **line 41** with ``exec = $HOME/.config/[your current window manager]/bin/polybar/status`` or just disable the module entirely remove the **lines 32-67** and also remove the **line 46** from ``$HOME/.config/[your current window manager]/polybar/config.ini`` with it says ``module-center``_
+
+  * Waybar
+   
+    _Still working for a fix_
+
+## Still lags even disabling the music module
+
+_You probably need to do a restart or it could be a picom problem which is unlikely but if is you can just remove the``picom.conf`` from ``$HOME/.config/[your current window manager]/picom.conf`` there's also uninstalling ``playerctl`` but this can disable some music functionality_
+
 # FAQ
 * **Will this conflict with my configs?**
 
 _No, Because this has it's own folder isolation so your configs in ``~/.config``_
-
-* **Wallpapers are blurry, big, out of place**
-
-_The wallpapers in the repo is on ``1980x800`` so you need to download a higher resolution of the wallpaper in https://www.wallpaperflare.com/search?wallpaper=pastel and put them in the config directory. For info [here](https://github.com/Deathemonic/SweetDots/wiki/Documentation#wallpaper-resolution)_
 
 * **Will this be maintain or update?**
 
