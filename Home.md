@@ -1,23 +1,27 @@
 # Introduction
+
 Welcome to the Wiki Page!
 
 Here you will find: Documentation, Extra Informations, and Troubleshot page
 
 # About
-It's a Pastel themed rice which uses both berrywm and bspwm
 
-Rather than use some common color pallete I decide to create my own, the color pallete is OC except for the base black and white pallete I just found it in a black trending section on [coolors.co](https://coloors.co)
+A Dotfiles Themed with [**SweetPastel**](https://github.com/SweetPastel), it's a dotfiles design to be understandable and hackable by anyone. Instead of making multiple ``Window Manager Configs`` with different style I opt in on just one style but it should be compatible to other ``Window Manage`` so if you switch to another ``Window Manager`` it should be the same style, except for **``BSPWM``** and **``i3``** because there top bars are different but overall it should be the same, plus it's less work. All the configs are stored in a folder so it won't conflict at your pre existing configs **(Except of the window managers they will conflict unless you backup your old files)**
 
-## BSPWM and BerryWM
-At first it used to be only berrywm cause I want this dotfiles to be centered at only berrywm and there's already a lot of BSPWM rices in r/unixporn
+## Window Managers
 
-But berrywm share the same usuage as bspwm, well the berrwm it's not really feature pack but it's best for low end devices, for minimalist people, and people who likes manual tilers
+There are 4 ``Window Managers`` supported right now and more will be coming soon and a **``wayland``** version of the dotfiles will also come. 
 
-After a  lot of thinking I decide add BSPWM support and rename the repository to SweetDots
+The ``Window Managers`` are: 
 
-More Window Managers will be added soon like i3, dwm, or maybe sway
+- BSPWM - A tiling window manager that represents windows as the leaves of a full binary tree.
 
-## Ports
-Like common other color palletes this also has ports but only limited cause I'm just one person
+- BerryWM - 
 
-All my pastel ports are located on a separate repo called [Pastel](https://github.com/Deathemonic/Pastel) but it's work in progress
+- i3-Gaps - 
+
+- LeftWM - A tiling window manager written in Rust that aims to be stable and performant.
+
+## How do this work?
+
+It's all thanks to the **``autostart``** file and **``config linking``**. The ``autostart`` file is where it starts the necessary programs in order to run the ``Window Manager`` properly, The ``top bar``, ``notifications``, ``compositor``, and ``etc.`` are started using that. The ``config linking`` is where the ``--config / -c`` option comes into play this allows me to just put all the configs into one folder.
