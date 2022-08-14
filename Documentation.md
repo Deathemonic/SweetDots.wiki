@@ -1,53 +1,63 @@
 # Dependencies
 
-A complete list of dependencies needed (I can't be bother listing them with there install site and what are they used for)
+A list of dependencies needed, I can't be bother listing them with there install site and what are they used for (May have different names for other distros)
 
-* berry-git 
-* bspwm-git
-* sxhkd-git 
+* xorg
+* base-devel
+* git
+* curl
+* moreutils
+* perl
+* bspwm-git / bspwm-rounded-corners-git
+* berry-git
+* i3-next-gaps
 * polybar-git 
+* rofi
+* rofi-emoji 
+* rofi-greenclip
+* alacritty 
 * picom-arian8j2-git 
-* eww-git
-* rofi 
-* kitty
-* dunst 
+* dunst-git 
+* eww-git 
+* ffmpeg
+* pipewire 
+* pipewire-alsa 
+* pipewire-pulse 
+* pipewire-jack
+* wireplumber
+* alsa-utils 
+* pamixer
+* bluez 
+* bluez-utils
+* mpd 
+* mpdris2-git
+* brightnessctl
+* playerctl 
+* light 
+* lm_sensors
+* feh 
+* i3lock-color 
+* sddm (Optional)
+* yad 
+* xclip 
+* scrot
+* slop 
+* gpick 
+* xfce4-power-manager 
+* zscroll 
+* neovim 
+* viewnior
+* ttf-sarasa-gothic
+* ttf-jetbrains-mono
+* nerd-fonts-jetbrains-mono
+* ttf-material-icons-git
 * gtk3 
+* gtk4
 * gtk-engine-murrine 
 * gnome-themes-extra 
-* alsa 
-* alsa-utils 
-* feh 
-* volumectl 
-* brightnessctl 
-* bluetoothctl 
-* playerctl 
-* i3lock-color 
-* ksuperkey 
-* sddm 
-* yad (Optional) 
-* cava (Optional) 
-* xclip 
-* pulseaudio 
-* pulseaudio-alsa 
-* pulseaudio-bluetooth 
-* xbrightness 
-* xcolor 
-* mpd
-* mpc 
-* mpdris2
-* polkit-gnome 
-* xfce4-power-manager 
-* viewnior 
-* maim 
-* ttf-sarasa-gothic 
-* ttf-jetbrains-mono 
-* ttf-icomoon-feather 
-* nerd-fonts-jetbrains-mono 
-* lm_sensors 
-* neovim 
-* zscroll 
 * papirus-icon-theme
 
+If you have a dependencies problems please make a [issue](https://github.com/Deathemonic/SweetDots/issues)
 
 # Installation
 While it's easy to install with just one command you can also do a Manual Installation and a Make Installations, **Also Install the nessary dependencies first**
