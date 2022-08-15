@@ -13,109 +13,104 @@
 
 # Directory Stucture
 ```sh
-berry / bspwm
+sweetconfigs-xorg
+├─ alacritty
+│  ├─ alacritty.yml
+│  ├─ colors.yml
+│  ├─ fonts.yml
+│  └─ mappings.yml
 ├─ bin
-│  ├─ eww
-│  │  ├─ cal
-│  │  ├─ dashboard
-│  │  ├─ eww
-│  │  ├─ lock
-│  │  └─ resources
-│  ├─ polybar
-│  │  ├─ bar
-│  │  ├─ scroll
-│  │  └─ status
-│  ├─ rofi
-│  │  ├─ askpass
+│  ├─ bar
+│  │  ├─ status
+│  │  └─ tray
+│  ├─ menu
 │  │  ├─ bluetooth
 │  │  ├─ confirm
 │  │  ├─ launcher
 │  │  ├─ network
-│  │  ├─ power
-│  │  ├─ run
+│  │  └─ power
+│  ├─ system
+│  │  ├─ autostart
+│  │  ├─ bar
+│  │  ├─ compositor
+│  │  └─ notification
+│  ├─ utilities
+│  │  ├─ brightness
+│  │  ├─ color-picker
+│  │  ├─ lockscreen
+│  │  ├─ screenrecord
 │  │  ├─ screenshot
-│  │  └─ window
-│  ├─ brightness
-│  ├─ compositor
-│  ├─ dunst
-│  ├─ programs
-│  ├─ takeshot
-│  └─ volume
-├─ cava
-│  └─ config
+│  │  └─ volume
+│  └─ widgets
+│     ├─ control-panel
+│     └─ info-panel
 ├─ dunst
 │  ├─ icons
-│  │  ├─ clock.svg
-│  │  ├─ image.svg
-│  │  ├─ loader.svg
-│  │  ├─ moon.svg
-│  │  ├─ sun.svg
-│  │  ├─ volume-1.svg
-│  │  ├─ volume-2.svg
-│  │  ├─ volume-x.svg
-│  │  └─ volume.svg
+│  │  ├─ brightness-1.svg
+│  │  ├─ brightness-2.svg
+│  │  ├─ brightness-3.svg
+│  │  ├─ brightness-4.svg
+│  │  ├─ brightness-5.svg
+│  │  ├─ brightness-6.svg
+│  │  ├─ brightness-7.svg
+│  │  ├─ clipboard.svg
+│  │  ├─ network.svg
+│  │  ├─ timer.svg
+│  │  ├─ volume-down.svg
+│  │  ├─ volume-medium.svg
+│  │  ├─ volume-mute.svg
+│  │  └─ volume-up.svg
 │  └─ dunstrc
 ├─ eww
 │  ├─ assets
-│  │  ├─ fallback.png
-│  │  ├─ lockscreen.png
-│  │  └─ profile.png
+│  │  ├─ avatar.png
+│  │  └─ fallback.png
 │  ├─ scripts
-│  │  ├─ check
-│  │  ├─ month
+│  │  ├─ controls
+│  │  ├─ logger
 │  │  ├─ music
-│  │  ├─ quotes
+│  │  ├─ scroll
 │  │  ├─ system
-│  │  └─ weather
+│  │  ├─ weather
+│  │  └─ workspaces
 │  ├─ src
 │  │  ├─ scss
 │  │  │  ├─ widgets
-│  │  │  │  ├─ calendar.scss
-│  │  │  │  ├─ clock.scss
-│  │  │  │  ├─ music.scss
-│  │  │  │  ├─ profile.scss
-│  │  │  │  ├─ quote.scss
-│  │  │  │  ├─ resources.scss
-│  │  │  │  └─ weather.scss
+│  │  │  │  ├─ control-panel.scss
+│  │  │  │  ├─ info-panel.scss
+│  │  │  │  └─ top-panel.scss
 │  │  │  ├─ colors.scss
 │  │  │  └─ style.scss
 │  │  └─ yuck
+│  │     ├─ widgets
+│  │     │  ├─ control-panel.yuck
+│  │     │  ├─ info-panel.yuck
+│  │     │  ├─ notification-panel.yuck
+│  │     │  └─ top-panel.yuck
 │  │     ├─ variables.yuck
-│  │     ├─ widgets.yuck
 │  │     └─ windows.yuck
 │  ├─ eww.scss
 │  └─ eww.yuck
-├─ kitty
-│  ├─ colors.conf
-│  ├─ kitty.conf
-│  ├─ mappings.conf
-│  └─ tabs.conf
+├─ picom
+│  └─ picom.conf
 ├─ polybar
 │  ├─ colors.ini
 │  ├─ config.ini
 │  ├─ decor.ini
 │  ├─ modules.ini
+│  ├─ stalonetrayrc
 │  └─ system.ini
 ├─ rofi
-│  ├─ askpass.rasi
 │  ├─ bluetooth.rasi
 │  ├─ colors.rasi
 │  ├─ confirm.rasi
-│  ├─ launcher.rasi
-│  ├─ networkmenu.ini
-│  ├─ networkmenu.rasi
+│  ├─ menu.rasi
+│  ├─ network.ini
+│  ├─ network.rasi
 │  ├─ power.rasi
-│  ├─ run.rasi
-│  ├─ screenshot.rasi
-│  └─ window.rasi
-├─ sxhkd
-│  └─ window.rasi
-├─ wallpapers
-│  ├─ pastel-car-blue.jpg
-│  ├─ pastel-headphones-blue.jpg
-│  └─ pastel-headphones-pink.jpg
-├─ autostart (berry)
-├─ bspwmrc (bspwm)
-├─ picom.conf
-└─ Xresources
+│  └─ screenutils.rasi
+└─ wallpapers
+   ├─ alone-tree.png
+   ├─ beach.png
+   └─ ...
 ```
