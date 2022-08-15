@@ -2,15 +2,15 @@
 
 ### Desktop Wallpaper
 
-_To change the wallpaper go to **``~/.config/sweetconfigs-xorg/bin/system/autostart``** in line 30, there you can see a string called ``feh --bg-fill -r -z $HOME/.config/sweetconfigs-xorg/wallpapers/stairs.png &`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/stairs.png`` to the path of the new wallpaper_
+_To change the wallpaper go to **``~/.config/sweetconfigs-xorg/bin/system/autostart``** in [line 30](https://github.com/Deathemonic/SweetDots/blob/190291bad1a1d1af022c8c2bb83bd596451687fc/sweetconfigs-xorg/bin/system/autostart#L30), there you can see a string called ``feh --bg-fill -r -z $HOME/.config/sweetconfigs-xorg/wallpapers/stairs.png &`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/stairs.png`` to the path of the new wallpaper_
 
 ### Use other wallpaper engine
 
-_If you want to use [``nitrogen``](https://github.com/l3ib/nitrogen/) instead of [``feh``](https://feh.finalrewind.org/) you can just remove line 30 from **``~/.config/sweetconfigs-xorg/bin/system/autostart``** and replace it with ``nitrogen --restore &``, same goes for other wallpaper engines_
+_If you want to use [``nitrogen``](https://github.com/l3ib/nitrogen/) instead of [``feh``](https://feh.finalrewind.org/) you can just remove [line 30](https://github.com/Deathemonic/SweetDots/blob/190291bad1a1d1af022c8c2bb83bd596451687fc/sweetconfigs-xorg/bin/system/autostart#L30) from **``~/.config/sweetconfigs-xorg/bin/system/autostart``** and replace it with ``nitrogen --restore &``, same goes for other wallpaper engines_
 
 ### Lockscreen Wallpaper
 
-_To change the wallpaper for the lockscreen go to **``~/.config/sweetconfigs-xorg/bin/utilities/lockscreen``** in line 3, there you can see a string called ``i3lock --fill -i $HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` to the path of the new wallpaper_
+_To change the wallpaper for the lockscreen go to **``~/.config/sweetconfigs-xorg/bin/utilities/lockscreen``** in [line 3](https://github.com/Deathemonic/SweetDots/blob/190291bad1a1d1af022c8c2bb83bd596451687fc/sweetconfigs-xorg/bin/utilities/lockscreen#L3), there you can see a string called ``i3lock --fill -i $HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` to the path of the new wallpaper_
 
 ## Weather Widget
 
