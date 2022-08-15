@@ -1,54 +1,59 @@
-# Fixes
-## Wallpapers are blurry, big, out of place
+## Change wallpaper
 
-_The wallpapers in the repo is on ``1980x800`` so you need to download a higher resolution of the wallpaper in https://www.wallpaperflare.com/search?wallpaper=pastel and put them in the config directory. For info [here](https://github.com/Deathemonic/SweetDots/wiki/Documentation#wallpaper-resolution)_
+### Desktop Wallpaper
 
-## My system is kinda laggy
+_To change the wallpaper go to **``~/.config/sweetconfigs-xorg/bin/system/autostart``** in line 30, there you can see a string called ``feh --bg-fill -r -z $HOME/.config/sweetconfigs-xorg/wallpapers/stairs.png &`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/stairs.png`` to the path of the new wallpaper_
 
-_It's due to zscroll is executing the playerctl in the background you can kill it using:_ 
-```sh
-killall zscroll
-```
-_But this disable this music module in your bar ``polybar & waybar`` if you want to keep the module and remove the scroll you can do this method:_
-  * Polybar
-    
-    _Replace the ``modules.ini`` in **line 41** with ``exec = $HOME/.config/[your current window manager]/bin/polybar/status`` or just disable the module entirely remove the **lines 32-67** and also remove the **line 46** from ``$HOME/.config/[your current window manager]/polybar/config.ini`` with it says ``module-center``_
+### Use other wallpaper engine
 
-  * Waybar
-   
-    _Still working for a fix_
+_If you want to use [``nitrogen``](https://github.com/l3ib/nitrogen/) instead of [``feh``](https://feh.finalrewind.org/) you can just remove line 30 from **``~/.config/sweetconfigs-xorg/bin/system/autostart``** and replace it with ``nitrogen --restore &``, same goes for other wallpaper engines_
 
-## Still lags even disabling the music module
+### Lockscreen Wallpaper
 
-_You probably need to do a restart or it could be a picom problem which is unlikely but if is you can just remove the``picom.conf`` from ``$HOME/.config/[your current window manager]/picom.conf`` there's also uninstalling ``playerctl`` but this can disable some music functionality_
+_To change the wallpaper for the lockscreen go to **``~/.config/sweetconfigs-xorg/bin/utilities/lockscreen``** in line 3, there you can see a string called ``i3lock --fill -i $HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` to the path of the new wallpaper_
+
+## Lag problems
+
+### Zscroll
+
+_The scrolling feature for the top bars can cause lag to fix it you need to replace it with a static music info_
+
+- Polybar
+
+_To replace it go to **``~/.config/sweetconfigs-xorg/polybar/module.ini``** in line 42, there you will see ``exec = $HOME/.config/sweetconfigs-xorg/bin/bar/status scroll-toggle`` change it to ``exec = $HOME/.config/sweetconfigs-xorg/eww/scripts/music title-artist
+``, these should reduce the lag_
+
+- Eww
+
+_To replace it go to **``~/.config/sweetconfigs-xorg/eww/src/yuck/widgets/top-panel.yuck``** in line 37, there you will see ``{music-scroll}`` change it to ``{title-artist}``_
+
+### Eww Top Panel
+
+_The eww version of the top bar can cause lag also you need to replace it with polybar to reduce the lag_
+
+_To do that go to **``~/.config/sweetconfigs-xorg/bin/system/bar``** in line 83, there you will see ``eww -c $HOME/.config/sweetconfigs-xorg/eww open top-panel`` change it to ``launch_bar``_
+
+### Compositor
+
+_The compositor / picom can also cause lag you need to use the normal backends instead on the experimental one and tweak the config_
+
+- No experimental backends
+
+_Go to **``~/.config/sweetconfigs-xorg/bin/system/compositor``** in line 8, there you will see instruction on how to do that_
+
+- Tweak config
+
+_To do that go to **``~/.config/sweetconfigs-xorg/picom/picom.conf``** there you can see ``shadow = true;`` and ``fading = true;`` set them to ``false`` that will reduce the lag. You can also use ``xrender`` as the backend in line 40 there you will see instruction on how to do it, there's also disabling round corners by setting ``corner-radius = 20;`` to ``0``_
+
+### Scripts
+
+_Scripts can also cause lag if you want you can disable them but some thing might broke so change something at you own risk, the scripts folder is located at ``~/.config/sweetconfigs-xorg/bin`` and ``~/.config/sweetconfigs-xorg/eww/scripts``_
 
 # FAQ
 * **Will this conflict with my configs?**
 
-_No, Because this has it's own folder isolation so your configs in ``~/.config``_
+_No and Yes, This won't config with your existing configs in your ``~/.config`` because everything it stored on a folder except for the ``Window Managers`` it self they will replace your pre existing **config directory** you might need to backup them first or if you run the install script they will be automatically backup in your ``~/.backups`` folder_
 
 * **Will this be maintain or update?**
 
-_Probably not because I have other projects to do so I can't do anything that overhaul the dotfiles, I probably fix or correct some stuff and added more Window Manager and that's It. This just a side hobby this isn't my daily desktop because I switch desktop all the time_
-
-* **Are you planning to add more Window Managers?**
-
-_That is my goal is to make a window manager collection with the same style, configuration, simplicity, and the stucture as the pre exist window managers, ``Hypr, AwesomeWM, i3, qtile, herbstluftwm, openbox, and xfce`` are the things come in my mind when I plan to add something_
-
-* **Will wayland be coming to your dotfiles?**
-
-_Yes, I'm already working on ``sway, hyprland, and wayfire``_
-
-# Tips And Tricks
-
-* **You can open the resource, dashboard, and calendar panel without using keybinds**
-
-_To open the calendar panel just left click at the time in your polybar, To open the resource panel just right click the power icon and middle click to open the dashboard_
-
-* **Most of the polybar icons are clickable and scrollable**
-
-_The Workspaces with circle icons are scrollable, You can control the volume and brightness by scrolling there icons in the top bar, The bluetooth icon and wifi icon are also clickable they will open the bluetooth menu and network menu_
-
-* **The music module and dashboard can support browser playback**
-
-_When you play on your browser like a youtube video it will show up on your polybar and it will scroll if the title is long same as the dashboard not only it support browser it support vlc, mpv, rhythmbox, and etc_
+_Yes, Overtime I will add more window managers and will keep on improving some stuff until I make new dotfiles. Plus I haven't even finished the wayland version_
