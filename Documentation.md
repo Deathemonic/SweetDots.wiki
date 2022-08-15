@@ -47,6 +47,7 @@ A list of dependencies needed, I can't be bother listing them with there install
 * zscroll 
 * neovim 
 * viewnior
+* ttf-roboto
 * ttf-sarasa-gothic
 * ttf-jetbrains-mono
 * nerd-fonts-jetbrains-mono
