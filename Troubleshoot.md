@@ -12,6 +12,10 @@ _If you want to use [``nitrogen``](https://github.com/l3ib/nitrogen/) instead of
 
 _To change the wallpaper for the lockscreen go to **``~/.config/sweetconfigs-xorg/bin/utilities/lockscreen``** in line 3, there you can see a string called ``i3lock --fill -i $HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` change it to ``$HOME/.config/sweetconfigs-xorg/wallpapers/cube.png`` to the path of the new wallpaper_
 
+## Weather Widget
+
+_You need to give your [openweather.com](https://home.openweathermap.org/users/sign_in) ``api key`` and ``id`` in **``~/.config/sweetconfigs-xorg/eww/scripts/weather``**. The ``key=""`` is your openweather api key put the key inside the parenthesis, the ``id=""`` is the ID of the city you want to track the weather. (You might have to wait a few minutes or hours in order it to work)_
+
 ## Lag problems
 
 ### Zscroll
