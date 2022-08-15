@@ -57,3 +57,7 @@ _No and Yes, This won't config with your existing configs in your ``~/.config`` 
 * **Will this be maintain or update?**
 
 _Yes, Overtime I will add more window managers and will keep on improving some stuff until I make new dotfiles. Plus I haven't even finished the wayland version_
+
+* **Why there's no battery stuff in your dotfiles?**
+
+_Because I don't use battery stuff and my laptop doesn't have a battery, I was planning to add them but I don't know how should that work out so I scrap it_ 
