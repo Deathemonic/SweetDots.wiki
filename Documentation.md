@@ -60,62 +60,21 @@ A list of dependencies needed, I can't be bother listing them with there install
 
 If you have a dependencies problems please make a [issue](https://github.com/Deathemonic/SweetDots/issues)
 
-# Configuring
+# Tips
 
-## Resolution
-My configs works better at 1280x800 so if you small or bigger than that you have to tweak something
+## Control-Panel Profile Picture
 
-This is mostly the EWW side
+_To change it just replace ``~/.config/sweetconfigs-xorg/eww/assets/avatar.png`` with your own one_
 
-For the eww window position just edit the ``windows.yuck`` in your eww directory
+## Toggle Panels
 
-```sh
-vim ~/.config/[berry/bspwm]/eww/src/yuck/windows.yuck
-```
+- Top Bar
 
-For the lockscreen edit the ``style.scss`` from _line 23 collumm 14_
-```sh
-vim ~/.config/[berry/bspwm]/eww/src/scss/style.css
-```
-Change it to your liking
+_You can toggle the ``info-panel`` and the ``control-panel`` by clicking the clock in the top bar. <kbd>Left Click</kbd> to open the ``info-panel`` and <kbd>Right Click</kbd> to open the ``control-panel``_
 
-## Colors
-All you have to edit if you want to change the color is:
+- Keybinds
 
-* ``bin/eww/dashboard``
-* ``cava/config``
-* ``dunst/dunstrc``
-* ``eww/src/scss/colors.scss``
-* ``kitty/colors.conf``
-* ``polybar/colors.ini``
-* ``rofi/colors.rasi``
-* ``autostart``
-
-## Tweaks
-
-### CJK
-This is just for polybar for rofi and etc are in WIP
-
-Edit ``polybar/config.ini`` _line 44 collumm 25_
-
-And change it at your corresponding language ***J = Japanse, K = Korean, CL = Classical orthography, SC = Simplified Chinese, TC = Traditional Chinese Taiwan, HC = Traditional Chinese Hong Kong***
-
-### Polybar Dots
-Just add ``dot`` between the modules in ``polybar/config.ini`` _line 47_
-
-### Profile picture
-Replace ``eww/assets/profile.png`` with your own
-
-### Wallpaper Resolution
-To change the wallpaper resolution go to this sites: 
-
-* https://www.wallpaperflare.com/classic-teal-car-die-cast-model-toy-car-pastel-colorful-wallpaper-zbiyz
-* https://www.wallpaperflare.com/pink-corded-headphones-minimalism-pastel-studio-shot-colored-background-wallpaper-iko
-* https://www.wallpaperflare.com/headphones-blue-pink-pastel-colors-bright-flat-lay-music-wallpaper-akjmt
-
-And click the ``Choose resolution & download this wallpaper`` and choose what resolution is your monitor after you download it
-
-Replace the old wallpapers from ``~/.config/[berry/bspwm]/wallpapers``
+_You can also toggle it using your keyboard. By pressing <kbd>Super + Alt + I</kbd> it will open the ``info-panel`` and by pressing <kdb>Super + Alt + C</kbd> it will open the ``control-panel``_
 
 # Keybinds
 
