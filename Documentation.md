@@ -42,7 +42,7 @@ A list of dependencies needed, I can't be bother listing them with there install
 * sddm (Optional)
 * yad 
 * xclip 
-* scrot
+* maim
 * slop 
 * gpick 
 * xfce4-power-manager 
