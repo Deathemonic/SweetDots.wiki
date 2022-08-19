@@ -53,7 +53,7 @@ A list of dependencies needed, I can't be bother listing them with there install
 * ttf-sarasa-gothic
 * ttf-jetbrains-mono
 * nerd-fonts-jetbrains-mono
-* ttf-material-icons-git
+* ttf-material-icons
 * gtk3 
 * gtk4
 * gtk-engine-murrine 
