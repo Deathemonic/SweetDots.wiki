@@ -53,6 +53,18 @@ _To do that go to **``~/.config/sweetconfigs-xorg/picom/picom.conf``** there you
 
 _Scripts can also cause lag if you want you can disable them but some thing might broke so change something at you own risk, the scripts folder is located at ``~/.config/sweetconfigs-xorg/bin`` and ``~/.config/sweetconfigs-xorg/eww/scripts``_
 
+## Resolution and Scaling
+
+### Widget large / small fonts
+
+- Font Config
+
+_Check this wiki: https://wiki.archlinux.org/title/font_configuration and Man page: https://man.archlinux.org/man/fonts-conf.5 on how to configure the font config but essentially just change the ``width``, ``size``, and ``spacing``_
+
+- Scss Tweaking
+
+_You can also tweak the ``scss`` of the widget it's located at ``~/.config/sweetconfigs-xorg/eww/src/scss``, the ``style.scss`` contains global variables and ``colors.scss`` just contains the colors the thing you want to edit are inside those ``folder`` above / bellow those ``files``. You need to edit the ``font-size`` , ``margin``, and ``padding`` to best suit you resolution, if you don't have knowledge about ``css`` there some tutorials on the internet that teaches you about ``css`` ex. https://www.w3schools.com/w3css/default.asp, you don't need to learn everything just the basics like change the ``padding``, ``margin`` and ``fonts`` and the rest is up to you_
+
 # FAQ
 * **Will this conflict with my configs?**
 
