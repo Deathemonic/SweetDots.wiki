@@ -65,6 +65,24 @@ _Check this wiki: https://wiki.archlinux.org/title/font_configuration and Man pa
 
 _You can also tweak the ``scss`` of the widget it's located at ``~/.config/sweetconfigs-xorg/eww/src/scss``, the ``style.scss`` contains global variables and ``colors.scss`` just contains the colors the thing you want to edit are inside those ``folder`` above / bellow those ``files``. You need to edit the ``font-size`` , ``margin``, and ``padding`` to best suit you resolution, if you don't have knowledge about ``css`` there some tutorials on the internet that teaches you about ``css`` ex. https://www.w3schools.com/w3css/default.asp, you don't need to learn everything just the basics like change the ``padding``, ``margin`` and ``fonts`` and the rest is up to you_
 
+## Music
+
+### Polybar
+
+- Polybar keeps flashing ``No players found``
+
+_This happens because your ``mpd`` isn't set up right or ``mpDris2`` isn't installed_
+
+- MPD doesn't show
+
+_Install ``mpDris2`` and copy the configuration from ``SweetDots/misc/mpDris2/mpDris2.conf`` to ``~/.config``_
+
+### Top-Panel
+
+- Music widget doesn't show
+
+_Install ``playerctl`` and ``zscroll``, and also setup your ``mpd`` and install ``mpDris2``_
+
 # FAQ
 * **Will this conflict with my configs?**
 
