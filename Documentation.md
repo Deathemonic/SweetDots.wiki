@@ -10,6 +10,7 @@ A list of dependencies needed, I can't be bother listing them with there install
 * perl
 * bspwm-git / bspwm-rounded-corners-git
 * berry-git
+* sxhkd
 * i3-gaps-next-git
 * polybar-git 
 * rofi
