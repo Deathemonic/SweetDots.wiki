@@ -1,0 +1,1 @@
+Merging both xorg and wayland configs into one and can be configured using toml,yaml,ini or json. It doesn't need to be window manager dependent it will work most window managers in xorg or wayland because only a single folder will rice the window manager.
